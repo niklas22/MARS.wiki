@@ -1,5 +1,6 @@
 # Server
-TODO
+Based on Java. JAX-RS Web Server.
 
 # Web interface
-TODO
+
+Based on Google Web Toolkit
