@@ -1,1 +1,1 @@
-MARS - Modern analytic running system
+MARS v0.1
