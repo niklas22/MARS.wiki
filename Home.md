@@ -12,9 +12,9 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 * Heart rate monitor in later release
 
 ## Team
-* Martin "Mars" Macheiner - Server and Web interface
-* Christian "Cars" Floh - iOS App
-* Niklas "Nars" Mayr - Apple Watch and iOS App
+* Martin Macheiner - Server and Web interface
+* Christian Floh - iOS App
+* Niklas Mayr - Apple Watch and iOS App
 
 ## Workflow
 
@@ -26,5 +26,22 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 6. Write web frontend
 7. Make pedometer data accessible for all platforms
 
+## Upcoming features
+* Burnt calories
+* Heart rate monitor
+* Login
+
 ## Effort Estimation
-Coming soon
+
+| Package                 | Time estimation   | Person  |
+| :---------------------- |:-----------------:| :------:|
+| Project setup           | 2h                | All     |
+| App UI prototype        | 3h                | CF      |
+| Watch UI prototype      | 3h                | NM      |
+| Server db setup         | 3h                | MM      |
+| Pedometer functionality | 8h                | CF, NM  |
+| Web interface prototype | 10h               | MM      |
+| App Login               | 3h                | CF, NM  |
+| App statistics          | 6h                | CF, NM  |
+| Watch functionality     | 4h                | NM      |
+| TOTAL                   | 44h               |         |
