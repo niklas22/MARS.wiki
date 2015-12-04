@@ -29,7 +29,7 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 ## Upcoming features
 * Burnt calories
 * Heart rate monitor
-* Login
+* Login Form
 
 ## Effort Estimation
 
