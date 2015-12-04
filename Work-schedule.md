@@ -2,8 +2,8 @@
 Work load for every working day. Bold items are daily goals.
 
 ### 03.12.2015
-* Git setup
-* Server setup
+* **Git setup**
+* **Server setup**
 * Effort estimation
 * Presentation
 * Work partition
