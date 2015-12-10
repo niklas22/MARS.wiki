@@ -14,3 +14,11 @@ Work load for every working day. Bold items are daily goals.
 * **Connection to server**
 * General UI draft (PedometerVC, StatsVC, HeartRateVC, Icons)
 * Database setup / Web interface draft
+
+### 10.12.2015
+* Login Form finish
+* Pedometer UI finish
+* Connection to server
+* Upload steps to server
+* Simulation mode
+* Heart-rate related extensions
