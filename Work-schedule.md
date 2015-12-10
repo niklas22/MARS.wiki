@@ -16,10 +16,10 @@ Work load for every working day. Bold items are daily goals.
 * Database setup / Web interface draft
 
 ### 10.12.2015
-* Login Form finish
-* **Pedometer UI finish**
 * **Connection to server**
+* **Pedometer UI finish**
 * **Upload steps to server**
+* Login Form finish
 * Simulation mode
 * Heart-rate related extensions
 
