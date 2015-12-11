@@ -33,15 +33,15 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 
 ## Effort Estimation
 
-| Package                 | Time estimation   | Person  |
-| :---------------------- |:-----------------:| :------:|
-| Project setup           | 2h                | All     |
-| App UI prototype        | 3h                | CF      |
-| Watch UI prototype      | 3h                | NM      |
-| Server db setup         | 3h                | MM      |
-| Pedometer functionality | 8h                | CF, NM  |
-| Web interface prototype | 10h               | MM      |
-| App Login               | 3h                | CF, NM  |
-| App statistics          | 6h                | CF, NM  |
-| Watch functionality     | 4h                | NM      |
-| TOTAL                   | 44h               |         |
+| Package                 | Time estimation   |   Time wasted  | Person  |
+| :---------------------- |:-----------------:|:--------------:|:------:|
+| Project setup           | 2h                | 4h             | All
+| App UI prototype        | 3h                | 3h             | CF
+| Watch UI prototype      | 3h                | 0h             | NM
+| Server db setup         | 3h                | 2h             | MM
+| Pedometer functionality | 8h                | 8h             | CF, NM
+| Web interface prototype | 10h               | 10h            | MM
+| App Login               | 3h                | 6h             | CF, NM
+| App statistics          | 6h                | 0h             | CF, NM
+| Watch functionality     | 4h                | 8h             | NM
+| TOTAL                   | 44h               | 41h            |
