@@ -24,7 +24,12 @@ Work load for every working day. Bold items are daily goals.
 * Heart-rate related extensions
 
 ### 11.12.2015
-* Heart-rate related extensions
+* **Heart-rate related extensions**
 * Simulation mode
 * Calculating Energy expenditure
 
+###14.12.2015
+* Full implementation heart rate
+* Simulation mode
+* Calculating Energy expenditure
+* UI bugs and nice features
