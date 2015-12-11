@@ -33,3 +33,4 @@ Work load for every working day. Bold items are daily goals.
 * Simulation mode
 * Calculating Energy expenditure
 * UI bugs and nice features
+* Adding server functionality for heart rate and support male and female users
