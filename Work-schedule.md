@@ -36,7 +36,7 @@ Work load for every working day. Bold items are daily goals.
 * Adding server functionality for heart rate and support male and female users
 
 ### 17.12.2015
-* **Adding server functionality for heart rate and support for male and female users**
+* **Adding server functionality for heart rate and support for male and female users and P-AR**
 * Calculating energy expenditure
 * **Simulation mode for steps and heart rate**
 * **UI fixtures**
