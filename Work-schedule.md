@@ -41,3 +41,10 @@ Work load for every working day. Bold items are daily goals.
 * **Simulation mode for steps and heart rate**
 * **UI fixtures**
 * Webinterface load steps data
+
+### 07.01.2015
+* Server
+** Male female
+** Store P-AR (int)
+** Store step length (int)
+** heart rate upload
