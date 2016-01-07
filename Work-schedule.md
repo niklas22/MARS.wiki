@@ -44,8 +44,9 @@ Work load for every working day. Bold items are daily goals.
 
 ### 07.01.2015
 * Server
-* * Male female
-* * Store P-AR (int)
-* * Store step length (int)
+- Male female
+- Store P-AR (int)
+- Store step length (int)
 * heart rate upload
 * Energy expenditure
+* Step length sign up
