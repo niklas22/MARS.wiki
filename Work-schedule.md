@@ -47,3 +47,9 @@ Work load for every working day. Bold items are daily goals.
 * heart rate upload
 * Energy expenditure
 * Step length sign up
+
+### 08.01.2015
+* App GPS support
+* Server GPS suppprt
+* Update energy expenditure
+* Upload heartrate
