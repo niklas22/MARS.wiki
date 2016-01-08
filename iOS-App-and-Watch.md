@@ -1,5 +1,8 @@
 # iOS App
 
+## Credentials
+* Google Elevation API Key: AIzaSyBEsjG1o1IHmamjNpXB62qyKJCia7ScdVk
+
 ## Login form
 * Segmented control in NavigationBar for login or registering
 * Remember me button
