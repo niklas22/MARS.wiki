@@ -1,6 +1,9 @@
 # TODO
 
 * Statistics
-* Speed Bugfix
 * Garmin Watch
 * Deploy Website
+
+# DONE
+
+* Speed Bugfix
