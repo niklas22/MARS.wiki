@@ -1,11 +1,13 @@
 # TODO
 
+* 3D Touch
 * Statistics
 * Garmin Watch
-* Deploy Website
-* Apply altitude in Energy Expenditure
 * Presentation
 
 # DONE
 
 * Speed Bugfix
+* Deploy Website
+* Apply altitude in Energy Expenditure
+
