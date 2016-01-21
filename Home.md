@@ -42,6 +42,13 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 | Pedometer functionality | 8h                | 8h             | CF, NM
 | Web interface prototype | 10h               | 10h            | MM
 | App Login               | 3h                | 6h             | CF, NM
-| App statistics          | 6h                | 0h             | CF, NM
 | Watch functionality     | 4h                | 8h             | NM
+| Energy Expenditure      | 5h                | 7h             | CF
+| Distance / Speed        | 3h                | 5h             | CF
+| Altitude Data           | 5h                | 4h             | CF
+| Statistics              | 6h                | 5h             | NM
+| Force Touch Feature     | 1h                | 5h             | NM
+| Healthkit               | 7h                | 10h            | NM
+| Heartrate               | 2h                | 2h             | NM
+| Garmin Watch            | 4h                | 6h             | MM
 | TOTAL                   | 44h               | 41h            |
