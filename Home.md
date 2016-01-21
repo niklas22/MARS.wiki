@@ -37,7 +37,6 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 | :---------------------- |:-----------------:|:--------------:|:------:|
 | Project setup           | 2h                | 4h             | All
 | App UI prototype        | 3h                | 3h             | CF
-| Watch UI prototype      | 3h                | 0h             | NM
 | Server db setup         | 3h                | 2h             | MM
 | Pedometer functionality | 8h                | 8h             | CF, NM
 | Web interface prototype | 10h               | 10h            | MM
@@ -51,4 +50,4 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 | Healthkit               | 7h                | 10h            | NM
 | Heartrate               | 2h                | 2h             | NM
 | Garmin Watch            | 4h                | 6h             | MM
-| TOTAL                   | 44h               | 41h            |
+| TOTAL                   | 66h               | 85h            |
