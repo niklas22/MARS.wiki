@@ -47,7 +47,7 @@ MARS is a project from three students, currently studying in Hagenberg, Austria.
 | Distance / Speed        | 3h                | 5h             | CF
 | Altitude Data           | 5h                | 4h             | CF
 | Statistics              | 6h                | 5h             | NM
-| Force Touch Feature     | 1h                | 5h             | NM
+|Force Touch Feature      | 1h                | 5h             | NM
 | Healthkit               | 7h                | 10h            | NM
 | Heartrate               | 2h                | 2h             | NM
 | Garmin Watch            | 4h                | 6h             | MM
